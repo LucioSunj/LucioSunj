@@ -1,7 +1,7 @@
 # Jun Sun (Lucio)
 
 I am currently a Research Assistant at Nanjing University (NJU), advised by Prof. Shangke Lyu, and I am **seeking PhD opportunities in embodied intelligence and robot learning.**
-Previously, I conducted research at Xi'an Jiaotong-Liverpool University (XJTLU) under the supervision of Prof. Yong Yue and Prof. Yaran Chen, and interned at Westlake Robotics.
+Previously, I conducted research at Xi'an Jiaotong-Liverpool University (XJTLU) under the supervision of Prof. Yaran Chen, and interned at Westlake Robotics.
 
 ## Goal
 Build an **embodied system** that can **robustly generalize and complete long-horizon, complex manipulation tasks** in open environments.
